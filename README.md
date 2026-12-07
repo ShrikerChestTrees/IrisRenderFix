@@ -57,7 +57,7 @@ The jar will be (if build is successed) in `*/build/libs/*.jar` (no sources!)
 IrisRenderFix is a fork of **[Solid Self](https://github.com/Cloakyi/solid-self)** by **[Cloaki](https://cloaki.de)**.
 The code taken from Solid Self is used under the MIT License, Copyright (c) 2026 Cloakiy (Cloaki). See [LICENSE](LICENSE) and [NOTICE](NOTICE.md).
 
-IrisRenderFix is not made, endorsed or supported by Cloaki. Please send questions and bug reports about IrisRenderFix to its author, ShrikerChestTree, not to Cloaki.
+IrisRenderFix **IS NOT** made endorsed or supported by Cloaki. Please send questions and bug issues about IrisRenderFix to **ShrikerChestTree** (not to Cloaki).
 
 <br>
 
