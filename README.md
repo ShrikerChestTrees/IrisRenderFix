@@ -1,6 +1,6 @@
 <div align="center">
 
-# IrisRenderFix (fork Solid Self)
+# IrisRenderFix (fork [Solid Self](https://www.curseforge.com/minecraft/mc-mods/solid-self))
 
 **Based on [Solid Self](https://github.com/Cloakyi/solid-self) by [Cloaki](https://cloaki.de), MIT License.**
 
