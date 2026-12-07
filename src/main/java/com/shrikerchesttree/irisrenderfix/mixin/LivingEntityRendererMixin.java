@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: MIT
+// Based on Solid Self (https://github.com/Cloakyi/solid-self), Copyright (c) 2026 Cloaki. See LICENSE and NOTICE.md.
+// Modifications Copyright (c) 2026 ShrikerChestTree
+
 package com.shrikerchesttree.irisrenderfix.mixin;
 
 import net.minecraft.client.renderer.entity.LivingEntityRenderer;

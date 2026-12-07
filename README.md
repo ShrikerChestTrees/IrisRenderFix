@@ -2,6 +2,8 @@
 
 # IrisRenderFix (fork Solid Self)
 
+**Based on [Solid Self](https://github.com/Cloakyi/solid-self) by [Cloaki](https://cloaki.de), MIT License.**
+
 **Fixed rendering for piglins, players and other stuff in 26.3 (Iris Vulkan/OpenGL). \*Support for SEUS PTGI HRR 2.1 REFORGED**
 
 </div>
@@ -52,7 +54,10 @@ The jar will be (if build is successed) in `*/build/libs/*.jar` (no sources!)
 
 ## CREDITS
 
-[support@cloaki.de](mailto:support@cloaki.de)
+IrisRenderFix is a fork of **[Solid Self](https://github.com/Cloakyi/solid-self)** by **[Cloaki](https://cloaki.de)**.
+The code taken from Solid Self is used under the MIT License, Copyright (c) 2026 Cloakiy (Cloaki). See [LICENSE](LICENSE) and [NOTICE](NOTICE.md).
+
+IrisRenderFix is not made, endorsed or supported by Cloaki. Please send questions and bug reports about IrisRenderFix to its author, ShrikerChestTree, not to Cloaki.
 
 <br>
 

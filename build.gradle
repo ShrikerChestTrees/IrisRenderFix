@@ -47,3 +47,9 @@ tasks.withType(JavaCompile).configureEach {
 java {
     withSourcesJar()
 }
+
+// The MIT License requires the copyright and license notice in every copy, including the jar.
+jar {
+    from("LICENSE")
+    from("NOTICE.md")
+}
