@@ -10,13 +10,15 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(targets = "net.irisshaders.iris.pipeline.programs.ShaderKey", remap = false)
 public abstract class IrisTextShaderProgramMixin {
     @Inject(method = "getProgram", at = @At("HEAD"), cancellable = true, remap = false)
-    private void irisrenderfix$routeWorldTextToOpaqueShader(CallbackInfoReturnable<Object> cir) {
+    private void irisrenderfix$routeWorldTextAndParticlesToOpaqueShader(CallbackInfoReturnable<Object> cir) {
         String shaderKey = String.valueOf(this);
         final String programName;
         if ("TEXT".equals(shaderKey)) {
             programName = "Entities";
         } else if ("TEXT_BE".equals(shaderKey)) {
             programName = "Block";
+        } else if ("PARTICLES".equals(shaderKey)) {
+            programName = "Entities";
         } else {
             return;
         }
