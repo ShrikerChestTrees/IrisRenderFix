@@ -8,7 +8,12 @@
     "LivingEntityRendererMixin",
     "PlayerSkinRenderInfoMixin",
     "RenderTypesMixin",
-    "IrisTextShaderProgramMixin"
+    "IrisTextShaderProgramMixin",
+    "CampfireSmokeParticleAlphaMixin",
+    "IrisEntityShaderDitherMixin",
+    "IrisShaderCreatorParticleDitherMixin",
+    "ParticleAgeAccessor",
+    "SingleQuadParticleAlphaAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
