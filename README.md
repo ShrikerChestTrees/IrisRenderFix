@@ -36,7 +36,13 @@ IrisRenderFix swaps that render type for cutout the one most mobs use. This rend
 | [`LivingEntityRendererMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/LivingEntityRendererMixin.java) | Fix for entities |
 | [`PlayerSkinRenderInfoMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/PlayerSkinRenderInfoMixin.java) | Fix for custom player heads |
 | [`RenderTypesMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/RenderTypesMixin.java) | Fix for banners |
-| [`IrisTextShaderProgramMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/IrisTextShaderProgramMixin.java) | Fix for signs (text on it) |
+| [`IrisTextShaderProgramMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/IrisTextShaderProgramMixin.java) | Fix for signs (text on it) and some particles |
+| [`CampfireSmokeParticleAlphaMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/CampfireSmokeParticleAlphaMixin.java) | Fix for smoke particle |
+| [`IrisEntityShaderDitherMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/IrisEntityShaderDitherMixin.java) | Fix for smoke particle |
+| [`IrisShaderCreatorParticleDitherMixin.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/IrisShaderCreatorParticleDitherMixin.java) | Fix for smoke particle |
+| [`ParticleAgeAccessor.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/ParticleAgeAccessor.java) | Fix for smoke particle |
+| [`SingleQuadParticleAlphaAccessor.java`](src/main/java/com/shrikerchesttree/irisrenderfix/mixin/SingleQuadParticleAlphaAccessor.java) | Fix for smoke particle |
+| [`CampfireSmokeDitherState.java`](src/main/java/com/shrikerchesttree/irisrenderfix/util/CampfireSmokeDitherState.java) | Fix for smoke particle |
 
 ## Build
 
