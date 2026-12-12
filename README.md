@@ -4,7 +4,7 @@
 
 **Based on [Solid Self](https://github.com/Cloakyi/solid-self) by [Cloaki](https://cloaki.de), MIT License.**
 
-**Fixed rendering for piglins, players and other stuff in 26.3 (Iris Vulkan/OpenGL). \*Support for SEUS PTGI HRR 2.1 REFORGED**
+**Fixed rendering for piglins, players and other stuff in 26.3+ (Iris Vulkan/OpenGL). \*Support for SEUS PTGI HRR 2.1 REFORGED**
 
 </div>
 
@@ -21,7 +21,7 @@ It happens with different shaders like sVision, SEUS PTGI HRR 2.1 REFORGED, Reth
 
 ## Installation
 
-1. Download [Fabric Loader](https://fabricmc.net/use/) for Minecraft 26.3
+1. Download [Fabric Loader](https://fabricmc.net/use/) for Minecraft 26.3+
 2. Put [Fabric API](https://modrinth.com/mod/fabric-api) and this mod into your `mods` folder
 3. Launch the game
 
