@@ -3,7 +3,7 @@
   "id": "irisrenderfix",
   "version": "${version}",
   "name": "IrisRenderFix (fork Solid Self)",
-  "description": "Fixed rendering for players, piglins and other stuff in 26.3 (Iris Vulkan/OpenGL). Based on Solid Self by Cloaki: https://github.com/Cloakyi/solid-self",
+  "description": "Fixed rendering for players, piglins and other stuff in 26.3+ (Iris Vulkan/OpenGL). Based on Solid Self by Cloaki: https://github.com/Cloakyi/solid-self",
   "authors": ["ShrikerChestTree"],
   "contributors": ["Cloaki (original Solid Self code, https://github.com/Cloakyi/solid-self)"],
   "contact": {
